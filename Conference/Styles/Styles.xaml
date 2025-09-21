@@ -1,0 +1,72 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" 
+                    xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes">
+
+    <Style x:Key="btn_edit" TargetType="Button">
+        <Setter Property="Height" Value="28" />
+        <Setter Property="Width" Value="80" />
+        <Setter Property="Background" Value="#17a2b8" />
+        <Setter Property="Foreground" Value="#ffffff" />
+        <Setter Property="Cursor" Value="Hand" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="Button">
+                    <Grid Background="#17a2b8" >
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="20"/>
+                            <ColumnDefinition Width="60"/>
+                        </Grid.ColumnDefinitions>
+                        <materialDesign:PackIcon Kind="Pencil" Width="15" Height="15" Margin="5,6,0,0" />
+                        <Label Grid.Column="1" Foreground="#fff" VerticalAlignment="Center" >Editar</Label>
+                    </Grid>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <Style x:Key="btn_delete" TargetType="Button">
+        <Setter Property="Height" Value="28" />
+        <Setter Property="Width" Value="80" />
+        <Setter Property="Background" Value="#dc3545" />
+        <Setter Property="Foreground" Value="#ffffff" />
+        <Setter Property="Cursor" Value="Hand" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="Button">
+                    <Grid Background="#dc3545" >
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="20"/>
+                            <ColumnDefinition Width="60"/>
+                        </Grid.ColumnDefinitions>
+                        <materialDesign:PackIcon Kind="Delete" Width="15" Height="15" Margin="5,6,0,0" />
+                        <Label Grid.Column="1" Foreground="#fff" VerticalAlignment="Center" >Borrar</Label>
+                    </Grid>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <Style x:Key="btn_delete_trash" TargetType="Button">
+        <Setter Property="Height" Value="20" />
+        <Setter Property="Width" Value="25" />
+        <Setter Property="Background" Value="#dc3545" />
+        <Setter Property="Foreground" Value="#ffffff" />
+        <Setter Property="Cursor" Value="Hand" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="Button">
+                    <Grid Background="#dc3545" >
+                        <materialDesign:PackIcon Kind="Delete" Width="15" Height="15" Margin="5,2,0,0" />
+                    </Grid>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <Style x:Key="MaterialDesignRaisedCustomButton" TargetType="{x:Type ButtonBase}" BasedOn="{StaticResource MaterialDesignRaisedButton}">
+        <Setter Property="Background" Value="#d6d432" />
+        <Setter Property="BorderBrush" Value="#a7a63c" />
+        <Setter Property="Foreground" Value="Black" />
+    </Style>
+    
+</ResourceDictionary>
